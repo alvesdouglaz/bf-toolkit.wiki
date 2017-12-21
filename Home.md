@@ -1,6 +1,7 @@
-# BFWPToolkit
+<h1 align="center">#BFWPToolkit</h1>
 
->Bem vindo ao Wiki do projeto
+> Bem vindo ao Wiki do projeto.
+> Aqui você aprenderá como as coisas funcionam no plugin, criar seu próprio módulo e como contribuir para o crescimento do plugin.
 
 ## Índice:
 ### Plugin:
